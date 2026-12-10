@@ -5,7 +5,7 @@ LETTER = """Dear future me,
 
 Remember the night I sent crypto to an address I had copied, not read. The first four characters matched, so I clicked send and watched a month of overtime vanish to a stranger. I had checked everything except the thing that mattered.
 
-Now I read the whole address aloud, send a tiny test first, and wait. Please keep doing that, even when you are tired or in a hurry. Speed was never the saving. Attention was.
+Now I read the whole address aloud, send a tiny test first, and wait. Please keep doing that, even when you are tired or in a hurry. Speed was never what saved me. Attention was.
 
 - Past you"""
 
